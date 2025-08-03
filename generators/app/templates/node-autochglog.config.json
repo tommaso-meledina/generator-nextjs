@@ -1,0 +1,5 @@
+{
+  "templateLocation": "templates/changelog/CHANGELOG.mustache",
+  "outputFilepath": "RELEASE_NOTES.md",
+  "initialTag": "Upcoming release"
+}

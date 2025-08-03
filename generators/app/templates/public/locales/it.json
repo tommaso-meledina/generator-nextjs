@@ -1,0 +1,38 @@
+{
+  "global": {
+    "OK": "Ok",
+    "UNDO": "Annulla",
+    "CONFIRM": "Conferma",
+    "DISMISS": "Chiudi",
+    "ADD": "Aggiungi",
+    "SAVE": "Salva",
+    "RESET": "Reset",
+    "NOT_FOUND_TITLE": "Pagina non trovata",
+    "NOT_FOUND_MESSAGE": "La pagina alla quale si è cercato di accedere non esiste. Forse non è ancora stata implementata, oppure è stato utilizzato un indirizzo errato.",
+    "HOME_LINK": "Torna all'inizio"
+  },
+  "landing": {
+    "TITLE": "<%= projectNamePascal %>",
+    "SUBTITLE": "Benvenuto in <%= projectNamePascal %>",
+    "WELCOME": "Questa applicazione è puramente dimostrativa, clicca sui link per visitare delle pagine di prova"
+  },
+  "page1": {
+    "NAME": "Pagina 1",
+    "SUBTITLE": "Questa è la pagina 1",
+    "TITLE": "<%= projectNamePascal %> - Pagina 1",
+    "FETCH_BUTTON": "Scarica dati",
+    "FETCH_RESULT": "Risultato della chiamata:"
+  },
+  "page2": {
+    "NAME": "Pagina 2",
+    "SUBTITLE": "Questa è la pagina 2",
+    "TITLE": "<%= projectNamePascal %> - Pagina 2",
+    "TRIGGER_ERROR_BUTTON": "Scatena un errore di prova",
+    "SAMPLE_ERROR": "Si è verificato un errore (ma è un errore di prova...)"
+  },
+  "error": {
+    "BOX_MESSAGE": "Qualcosa è andato storto",
+    "GENERIC_FALLBACK": "Errore imprevisto",
+    "UNAUTHORIZED": "Non si dispone dei privilegi necessari"
+  }
+}

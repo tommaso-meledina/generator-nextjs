@@ -1,0 +1,15 @@
+{
+  "name": "generator-nextjs",
+  "version": "0.0.1",
+  "description": "A scaffolding tool for NextJS applications",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "BudWhiteStudying",
+  "license": "MIT",
+  "dependencies": {
+    "yeoman-generator": "^7.4.0"
+  },
+  "type": "module"
+}

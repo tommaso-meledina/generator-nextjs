@@ -1,0 +1,34 @@
+{
+  "usesTypeScript": true,
+  "usesStyledComponents": true,
+  "testLibrary": "Testing Library",
+  "component": {
+    "page": {
+      "customDirectory": "template-name",
+      "customTemplates": {
+        "component": "templates/page/TemplateName.tsx",
+        "lazy": "templates/page/page.tsx",
+        "style": "templates/page/TemplateName.module.css",
+        "test": "templates/page/TemplateName.test.tsx"
+      },
+      "path": "src/app",
+      "withStyle": true,
+      "withTest": true,
+      "withStory": false,
+      "withLazy": true
+    },
+    "default": {
+      "path": "src/components",
+      "customTemplates": {
+        "component": "templates/component/TemplateName.tsx",
+        "style": "templates/component/TemplateName.module.css",
+        "lazy": "templates/component/TemplateName.lazy.tsx",
+        "test": "templates/component/TemplateName.test.tsx"
+      },
+      "withStyle": true,
+      "withTest": true,
+      "withStory": false,
+      "withLazy": true
+    }
+  }
+}

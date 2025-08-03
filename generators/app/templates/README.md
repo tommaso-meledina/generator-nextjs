@@ -1,0 +1,7 @@
+# <%= projectNamePascal %>
+
+## Architecture
+
+## Running
+
+## Contributing?

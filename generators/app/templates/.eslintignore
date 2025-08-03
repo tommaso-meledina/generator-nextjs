@@ -1,0 +1,4 @@
+templates/*
+**/*.config.js
+**/*.setup.js
+src/types/*
